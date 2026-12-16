@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Ravan AI, an educational driving simulation with a rule-based driving agent and an interactive traffic safety dashboard.">
+  <meta name="theme-color" content="#07111d">
+  <title>Ravan AI — Driving simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Ravan AI home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span><strong>Ravan AI</strong><small>Driving simulation</small></span>
+    </a>
+    <a class="nav-link" href="/dashboard/">Explore the safety dashboard <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">EDUCATIONAL TRAFFIC SIMULATION</p>
+        <h1>A closer look at safer driving decisions.</h1>
+        <p class="intro">Ravan AI brings together a three-lane traffic simulation, a rule-based Agent Drive mode, and explainable road-risk indicators.</p>
+        <div class="actions">
+          <a class="button primary" href="/dashboard/">Explore traffic scenarios <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="#simulation">Watch the simulation</a>
+        </div>
+        <p class="note">A research and learning prototype. It does not connect to or control a real vehicle.</p>
+      </div>
+      <div class="hero-visual">
+        <img src="/assets/screenshots/ravan-ai-agent-drive.png" alt="Ravan AI simulation dashboard with Agent Drive enabled">
+        <div class="visual-caption"><span class="live-dot"></span>Agent Drive · simulated traffic</div>
+      </div>
+    </section>
+
+    <section class="simulation section" id="simulation">
+      <div class="section-heading">
+        <div><p class="eyebrow">SEE IT IN ACTION</p><h2>Agent Drive responds to the road.</h2></div>
+        <a class="text-link" href="/assets/videos/ravan-ai-simulation-demo.mp4">Open video <span aria-hidden="true">↗</span></a>
+      </div>
+      <video controls preload="metadata" poster="/assets/screenshots/ravan-ai-agent-drive.png" aria-label="Ravan AI simulation demo with spoken assistant narration">
+        <source src="/assets/videos/ravan-ai-simulation-demo.mp4" type="video/mp4">
+        Your browser does not support embedded video. <a href="/assets/videos/ravan-ai-simulation-demo.mp4">Open the simulation demo.</a>
+      </video>
+      <p class="caption">The clip shows the simulated dashboard and includes spoken assistant narration.</p>
+    </section>
+
+    <section class="features section">
+      <div class="section-heading"><div><p class="eyebrow">WHAT YOU CAN EXPLORE</p><h2>Simulation details, made visible.</h2></div></div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-number">01</span>
+          <h3>Traffic and following gaps</h3>
+          <p>Move through held-out synthetic traffic scenarios and inspect how the gap changes over time.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">02</span>
+          <h3>Risk and recommendations</h3>
+          <p>Review time-to-collision, time headway, model output, and the suggested response at each step.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">03</span>
+          <h3>Explainable predictions</h3>
+          <p>See which model features raise or lower a prediction in the selected sample.</p>
+        </article>
+      </div>
+      <a class="button primary dashboard-cta" href="/dashboard/">Open the interactive dashboard <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="screenshots section" aria-label="More simulation screenshots">
+      <figure><img src="/assets/screenshots/ravan-ai-dashboard.png" alt="Ravan AI dashboard in the ready state"><figcaption>Dashboard ready state</figcaption></figure>
+      <figure><img src="/assets/screenshots/ravan-ai-agent-drive.png" alt="Agent Drive monitoring nearby vehicles"><figcaption>Agent Drive monitoring nearby traffic</figcaption></figure>
+    </section>
+  </main>
+
+  <footer><span>Ravan AI · Educational driving simulation</span><span>Simulation advice only · No real vehicle control</span></footer>
+</body>
+</html>

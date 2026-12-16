@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+dist/
 
 # Local credentials and environment overrides
 .env
@@ -33,3 +34,5 @@ data/contact_v2/model/test_predictions.csv
 # Training checkpoints, TensorBoard logs, and long per-step RL trajectories
 data/rl_runs/
 data/rl_evaluations/
+
+.vercel

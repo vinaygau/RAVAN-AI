@@ -15,6 +15,14 @@ The images below are rendered from the project’s Pygame dashboard and determin
 
 [Watch the 18-second Agent Drive simulation demo with spoken assistant narration](assets/videos/ravan-ai-simulation-demo.mp4). The clip is rendered from the project's deterministic traffic simulation and Pygame dashboard. Recreate it in PowerShell with `.\scripts\render_showcase_video.ps1`; FFmpeg must be available on `PATH`, and the voice script prefers an installed en-IN voice.
 
+## Web deployment
+
+The Vercel site presents the simulation video and screenshots alongside the interactive Phase 9 research dashboard. The native Pygame driving game remains a desktop application. Vercel builds the static site from `site/`, `dashboard/`, and the Phase 9 data bundle using:
+
+```powershell
+npx vercel --prod
+```
+
 ## Run
 
 From this folder in PowerShell:
