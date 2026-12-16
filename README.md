@@ -17,7 +17,18 @@ The images below are rendered from the project’s Pygame dashboard and determin
 
 ## Web deployment
 
-The Vercel site presents the simulation video and screenshots alongside the interactive Phase 9 research dashboard. The native Pygame driving game remains a desktop application. Vercel builds the static site from `site/`, `dashboard/`, and the Phase 9 data bundle using:
+The Vercel site includes a playable browser version of the driving simulation at `/game/`, plus the demo video, screenshots, and interactive Phase 9 research dashboard. The browser game reuses the project's Pygame renderer, traffic simulation, risk checks, lane planner, and rule-based Agent Drive policy. Browser play supports keyboard and mouse controls; desktop-only Ollama chat and voice input are not included in the browser build. The browser coach displays live guidance as text. This remains an educational simulation and does not control a real vehicle.
+
+To rebuild the browser game after changing the shared simulation code, install its packaging dependencies and run the build scripts:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements-browser-game.txt
+.venv\Scripts\python.exe scripts/build_browser_game.py
+node scripts/build_vercel_site.mjs
+```
+
+Vercel builds the static site from `site/`, `dashboard/`, and the Phase 9 data bundle using:
 
 ```powershell
 npx vercel --prod

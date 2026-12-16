@@ -9,8 +9,10 @@ const root = path.resolve(scriptDir, '..');
 const output = path.join(root, 'dist');
 
 await mkdir(output, { recursive: true });
+await rm(path.join(output, 'game'), { recursive: true, force: true });
 await copyFile(path.join(root, 'site', 'index.html'), path.join(output, 'index.html'));
 await copyFile(path.join(root, 'site', 'style.css'), path.join(output, 'style.css'));
+await cp(path.join(root, 'site', 'game'), path.join(output, 'game'), { recursive: true });
 await cp(path.join(root, 'dashboard'), path.join(output, 'dashboard'), { recursive: true });
 await cp(path.join(root, 'data', 'phase9'), path.join(output, 'data', 'phase9'), { recursive: true });
 await cp(path.join(root, 'assets', 'screenshots'), path.join(output, 'assets', 'screenshots'), { recursive: true });
@@ -22,4 +24,4 @@ for (const generatedVercelFile of ['.vercel', '.env.local', '.gitignore']) {
 }
 
 console.log(`Prepared static Vercel site at ${output}`);
-console.log('Routes: /, /dashboard/, /assets/videos/ravan-ai-simulation-demo.mp4');
+console.log('Routes: /, /game/, /dashboard/, /assets/videos/ravan-ai-simulation-demo.mp4');

@@ -32,6 +32,7 @@ h1 { max-width: 510px; margin: 0; font-size: clamp(38px, 5vw, 62px); line-height
 .button.primary { border-color: transparent; background: linear-gradient(110deg, #30c9de, #58e3b0); color: #061621; }
 .button.secondary { background: #0b1a29; color: var(--ink); }
 .note { margin: 20px 0 0; color: #71879b; font-size: 10px; line-height: 1.6; }
+.game-controls { max-width: 465px; margin: 15px 0 0; color: #8fa9bb; font-size: 11px; line-height: 1.7; }
 .hero-visual { position: relative; padding: 10px; border: 1px solid #244057; border-radius: 15px; background: linear-gradient(145deg, rgba(59, 180, 204, .14), rgba(10, 25, 40, .72)); box-shadow: 0 25px 90px rgba(0, 0, 0, .32); }
 .hero-visual img { display: block; width: 100%; border-radius: 9px; }
 .visual-caption { display: flex; align-items: center; gap: 8px; padding: 12px 5px 3px; color: #b6cbd8; font-size: 11px; }
